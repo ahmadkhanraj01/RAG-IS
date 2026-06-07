@@ -170,6 +170,8 @@ streamlit run app.py
 ```
 
 Then open your browser at: **http://localhost:8501**
+<img width="1920" height="957" alt="Screenshot from 2026-06-07 09-38-55" src="https://github.com/user-attachments/assets/6309cf4a-358b-4fd0-908b-b8914f336c34" />
+
 
 ---
 
@@ -249,8 +251,6 @@ TOP_K           = 4               # number of chunks retrieved per query
 ## 💬 Example Questions to Try
 
 ```
-What is the difference between DAC and MAC?
-Explain RBAC with an example
 What are the types of malware?
 How does malware spread?
 Write a note on the malware lifecycle in detail
@@ -321,7 +321,7 @@ This project was built in 4 phases:
 
 ## 👨‍💻 Author
 
-**Ahmad**
+**Muhammad Ahmad Khan**
 - Built as a first RAG project for the Information Security subject
 - Hardware: Dell Vostro 7500 | i7-10750H | 16GB RAM | GTX 1650 Ti
 - Built with: Python, LangChain, ChromaDB, Ollama, Streamlit
